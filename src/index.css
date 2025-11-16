@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@100..900&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Yellowtail&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+@import "tailwindcss";
+
+:root {
+    --main_background: #f9f8f8;
+    --primary_color: #274c5b;
+    --secondary_color: #efd372;
+    --green_color: #7eb693;
+    --gray_color: #d4d4d4;
+    --soft_background: #eff6f1;
+    --text_dark: #525c60;
+
+    --font-family: "Roboto", sans-serif;
+    --second-family: "Open Sans", sans-serif;
+    --third-family: "Yellowtail", cursive;
+    --font3: "Inter", sans-serif;
+}
+
+@theme {
+    --color-bg-light: var(--main_background);
+    --color-bg-soft: var(--soft_background);
+
+    --color-primary: var(--primary_color);
+    --color-second-primary: var(--secondary_color);
+    --color-green: var(--green_color);
+    --color-gray: var(--gray_color);
+
+    --color-text-dark: var(--text_dark);
+
+    --font-roboto: var(--font-family);
+    --font-open-sans: var(--second-family);
+    --font-yellowtail: var(--third-family);
+    --font-inter: var(--font3);
+}
+
+.container {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 1800px;
+    font-family: var(--font-roboto);
+}
